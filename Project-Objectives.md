@@ -1,6 +1,5 @@
-# Project Objectives
-
-This project represents the back end user microservice of the Year Planner application. It is a RESTful API with a SQL Server database, hosted on Azure in a Kubernetes cluster.
+This project represents the back end user microservice of the Year Planner application.
+It is a RESTful API with a SQL Server database, hosted on Azure in a Kubernetes cluster.
 
 Technologies:
 
