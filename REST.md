@@ -1,0 +1,9 @@
+Verbs:
+
+* GET
+* POST
+* PUT
+* PATCH
+* DELETE
+* HEAD
+* OPTIONS
