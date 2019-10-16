@@ -8,3 +8,7 @@ Technologies:
 * ASP.NET Core 3
 * Entity Framework Core 3
 * SQL Server
+* Docker
+* Kubernetes
+* Istio
+* Azure
