@@ -1,1 +1,1 @@
-Welcome to the year-planner-users wiki!
+Hello and welcome to the Year Planner Users API Wiki!
